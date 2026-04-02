@@ -1,0 +1,11 @@
+{
+    "themes": [
+        {
+            "name": "Lafleur",
+            "icon_url": "https://raw.githubusercontent.com/j3extreme/CSCThemer-Repo/main/themes/GT-I9300/Lafleur.png",
+            "download_url": "https://raw.githubusercontent.com/j3extreme/CSCThemer-Repo/main/themes/GT-I9300/Lafleur.zip",
+            "android_version": "4.3",
+            "model": "GT-I9300"
+        }
+    ]
+}
